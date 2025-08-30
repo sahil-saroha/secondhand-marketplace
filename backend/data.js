@@ -1,0 +1,30 @@
+const products = [
+  { id: 1, name: "iPhone 12", category: "Electronics", description: "Used iPhone 12 in good condition", price: 35000, image: "https://via.placeholder.com/300" },
+  { id: 2, name: "Samsung Galaxy S21", category: "Electronics", description: "Second hand Samsung Galaxy S21", price: 28000, image: "https://via.placeholder.com/300" },
+  { id: 3, name: "MacBook Pro 2019", category: "Laptops", description: "16GB RAM, 512GB SSD", price: 75000, image: "https://via.placeholder.com/300" },
+  { id: 4, name: "Dell XPS 13", category: "Laptops", description: "Ultra portable Dell laptop", price: 65000, image: "https://via.placeholder.com/300" },
+  { id: 5, name: "HP Pavilion", category: "Laptops", description: "Good for students", price: 30000, image: "https://via.placeholder.com/300" },
+  { id: 6, name: "Canon DSLR", category: "Cameras", description: "Used Canon DSLR with kit lens", price: 25000, image: "https://via.placeholder.com/300" },
+  { id: 7, name: "Nikon DSLR", category: "Cameras", description: "Excellent for beginners", price: 22000, image: "https://via.placeholder.com/300" },
+  { id: 8, name: "Sony Headphones", category: "Accessories", description: "Noise cancelling headphones", price: 8000, image: "https://via.placeholder.com/300" },
+  { id: 9, name: "Apple Watch", category: "Wearables", description: "Series 6 Apple Watch", price: 18000, image: "https://via.placeholder.com/300" },
+  { id: 10, name: "Fitbit Charge", category: "Wearables", description: "Fitness tracker", price: 5000, image: "https://via.placeholder.com/300" },
+  { id: 11, name: "Dining Table", category: "Furniture", description: "Wooden dining table with 4 chairs", price: 12000, image: "https://via.placeholder.com/300" },
+  { id: 12, name: "Office Chair", category: "Furniture", description: "Ergonomic office chair", price: 7000, image: "https://via.placeholder.com/300" },
+  { id: 13, name: "Sofa Set", category: "Furniture", description: "3-seater sofa set", price: 15000, image: "https://via.placeholder.com/300" },
+  { id: 14, name: "Washing Machine", category: "Appliances", description: "Front load washing machine", price: 18000, image: "https://via.placeholder.com/300" },
+  { id: 15, name: "Refrigerator", category: "Appliances", description: "Double door fridge", price: 22000, image: "https://via.placeholder.com/300" },
+  { id: 16, name: "Microwave Oven", category: "Appliances", description: "Convection microwave oven", price: 8000, image: "https://via.placeholder.com/300" },
+  { id: 17, name: "Cricket Bat", category: "Sports", description: "English willow bat", price: 4000, image: "https://via.placeholder.com/300" },
+  { id: 18, name: "Football Shoes", category: "Sports", description: "Nike football shoes", price: 2500, image: "https://via.placeholder.com/300" },
+  { id: 19, name: "Treadmill", category: "Sports", description: "Foldable treadmill", price: 30000, image: "https://via.placeholder.com/300" },
+  { id: 20, name: "Mountain Bike", category: "Bicycles", description: "21-gear MTB cycle", price: 10000, image: "https://via.placeholder.com/300" },
+  { id: 21, name: "Road Bike", category: "Bicycles", description: "Lightweight road cycle", price: 12000, image: "https://via.placeholder.com/300" },
+  { id: 22, name: "Kids Bicycle", category: "Bicycles", description: "Small bicycle for kids", price: 3000, image: "https://via.placeholder.com/300" },
+  { id: 23, name: "Harry Potter Books", category: "Books", description: "Complete set of Harry Potter", price: 2500, image: "https://via.placeholder.com/300" },
+  { id: 24, name: "Programming in C", category: "Books", description: "Tech book for beginners", price: 400, image: "https://via.placeholder.com/300" },
+  { id: 25, name: "Lord of the Rings", category: "Books", description: "Trilogy set", price: 1500, image: "https://via.placeholder.com/300" },
+  // ... (add more up to 50)
+];
+
+module.exports = products;
